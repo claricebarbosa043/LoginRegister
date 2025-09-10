@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register Page</title>
+
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  
+  <style>
+    
+    body { 
+      font-family: Arial; 
+      margin: 0; 
+      padding: 0; 
+    }
+    
+      .bg {
+      position: fixed; 
+      width: 100%; 
+      height: 100%;
+      
+      
+    }
+    .register-box {
+      background: rgba(0, 0, 0, 0.75);
+      color: white; 
+      padding: 30px;
+      border-radius: 15px; 
+      width: 350px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center; 
+      box-shadow: 0 0 15px #ff7518;
+    }
+    .register-box h2 {
+      
+      margin-bottom: 20px;
+      font-family: "Ink Free";
+      color: #ffcc66;
+      
+    }
+    
+    .input-group {
+      position: relative;
+      margin-top: 12px;
+    }
+
+    .input-group i {
+
+      position: absolute;
+      left: 10px;
+      line-height: 40px; 
+      color: #999;
+    }
+
+    .input-group input {
+      width: 85%;
+      padding: 10px 10px 10px 40px; 
+      border-radius: 8px;
+    }
+    .hint {
+
+      font-size: 12px; 
+      text-align: left;
+      color: #ccc; 
+      margin-bottom: 5px;
+    }
+
+    .register-box button {
+      
+      width: 100%; 
+      padding: 10px;
+      background: #ff7518;
+      border-radius: 8px; 
+      color: white;
+      cursor: pointer;
+      margin-top: 15px;
+      
+    }
+    .register-box button:hover { 
+      background: #e65c00; }
+    .register-box p {
+      font-size: 14px;
+      color: white;
+    }
+    .register-box a {
+      
+      color: #ffcc66; 
+     
+    }
+    .register-box a:hover { 
+      text-decoration: underline; 
+    }
+
+    
+  </style>
+</head>
+<body>
+
+  <!-- Background -->
+  <img src="https://cdn.pixabay.com/photo/2021/10/29/11/54/halloween-6751690_960_720.png" class="bg">
+
+ 
+  <div class="register-box">
+    <h2>Register</h2>
+
+
+    <form>
+      <!-- Username -->
+      <div class="input-group">
+        <i class="bi bi-person-fill"></i>
+        <input type="text" placeholder="Username" required>
+      </div>
+      <div class="hint">Please enter your username</div>
+
+      <!-- Email -->
+      <div class="input-group">
+        <i class="bi bi-envelope-fill"></i>
+        <input type="email" placeholder="Email Address" required>
+      </div>
+      <div class="hint">Please enter your email address</div>
+
+      <!-- Phone -->
+      <div class="input-group">
+        <i class="bi bi-telephone-fill"></i>
+        <input type="tel" placeholder="Phone Number" required>
+      </div>
+      <div class="hint">Please enter your phone number</div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <i class="bi bi-person-check"></i>
+        <input type="password" placeholder="Password" required>
+      </div>
+      <div class="hint">Please enter your password</div>
+
+      <!-- Confirm Password -->
+      <div class="input-group">
+        <i class="bi bi-person-check-fill"></i>
+        <input type="password" placeholder="Confirm Password" required>
+      </div>
+      <div class="hint">Please confirm your password</div>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p>Already have an account? <a href="index.html">Login</a></p>
+  </div>
+
+</body>
+</html>
